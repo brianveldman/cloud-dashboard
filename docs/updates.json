@@ -1,5 +1,12 @@
 [
   {
+    "title": "Defending against ARTEX with Microsoft Perception",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
+    "description": "<p>ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/\">Defending against ARTEX with Microsoft Perception</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-11-29T18:15:41.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[In preview] Public Preview: ECMP Nexthop ",
     "link": "https://azure.microsoft.com/updates?id=582326",
     "description": "Equal-Cost Multi-Path (ECMP)\r\nrouting for Azure Virtual Network is now available in public preview, enabling\r\ncustomers to distribute traffic across multiple network appliances using a\r\nsingle user-defined route (UDR). \r\nCustomers can configure 2 to 16 next-h",
@@ -689,13 +696,6 @@
     "title": "[Launched] Generally Available: Rename Server in Azure Database for MySQL",
     "link": "https://azure.microsoft.com/updates?id=581140",
     "description": "We’re excited to announce the general availability of server renaming for Azure Database for MySQL. Now you can update the name of an existing server instance without needing to recreate the server, migrate data, or disrupt applications. You can adopt cle",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Windows Server 2028",
-    "link": "https://azure.microsoft.com/updates?id=581135",
-    "description": "Windows Server 2028, the next Long-Term Servicing Channel (LTSC) release of Windows Server, is now in public preview. It brings together security, virtualization, hybrid cloud management, and hybrid intelligence investments to support mission-critical wor",
     "pubDate": "2026-11-17T20:00:32.000Z",
     "source": "Azure Updates"
   }
