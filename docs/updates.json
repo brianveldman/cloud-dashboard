@@ -1,5 +1,12 @@
 [
   {
+    "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
+    "link": "https://azure.microsoft.com/updates?id=582307",
+    "description": "Azure File Sync\r\nenables seamless tiering of data from on-premises Windows Servers to Azure\r\nFiles for hybrid use cases and simplified migration. It also enables you to\r\nleverage the performance, flexibility and compatibility of your on-premises\r\nWindows file",
+    "pubDate": "2026-11-30T17:41:29.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "Defending against ARTEX with Microsoft Perception",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
     "description": "<p>ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/\">Defending against ARTEX with Microsoft Perception</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -689,13 +696,6 @@
     "title": "[In preview] Public Preview: Azure Compute Spot plus",
     "link": "https://azure.microsoft.com/updates?id=581145",
     "description": "Azure Compute Spot plus, now in public preview, is an enhanced tier of Azure Spot Virtual Machines, bringing greater runtime consistency and earlier eviction signals to interruption-tolerant workloads.Standard Spot suits highly resilient workloads focused",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Rename Server in Azure Database for MySQL",
-    "link": "https://azure.microsoft.com/updates?id=581140",
-    "description": "We’re excited to announce the general availability of server renaming for Azure Database for MySQL. Now you can update the name of an existing server instance without needing to recreate the server, migrate data, or disrupt applications. You can adopt cle",
     "pubDate": "2026-11-17T20:00:32.000Z",
     "source": "Azure Updates"
   }
