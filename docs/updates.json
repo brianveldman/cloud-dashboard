@@ -1,5 +1,47 @@
 [
   {
+    "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
+    "link": "https://azure.microsoft.com/updates?id=582081",
+    "description": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
+    "pubDate": "2026-12-01T17:26:20.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems ",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/",
+    "description": "<p>​We’re honored that Microsoft has been named a Leader in the inaugural Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/microsoft-named-a-leader-in-the-first-ever-gartner-magic-quadrant-for-integrated-security-operations-center-systems/\">Microsoft named a Leader in the first-ever Gartner® Magic Quadrant™ for Integrated Security Operations Center Systems </a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-01T17:00:00.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "Ready-to-use campaigns for SMB customers",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#4",
+    "description": "Workspace: General • Announced: December 1",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Microsoft 365 Copilot for Education Pricing Update",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#3",
+    "description": "Workspace: General • Announced: December 1",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Changes to A1 CSP offer price lists",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#2",
+    "description": "Workspace: General • Announced: December 1",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Updated Microsoft Partner Agreement effective December 1, 2026",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#1",
+    "description": "Workspace: General • Announced: December 1",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
     "title": "[In preview] Public Preview: PITR Immutability",
     "link": "https://azure.microsoft.com/updates?id=582185",
     "description": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
@@ -654,48 +696,6 @@
     "title": "[Launched] Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet",
     "link": "https://azure.microsoft.com/updates?id=581259",
     "description": "IBM Spectrum LSF integrates with Azure Compute Fleet for elastic, cost-efficient HPC workload orchestration.The IBM LSF Resource Connector for Azure Compute Fleet provisions and releases compute capacity based on workload demand. Extend on-premises LSF en",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Artifact Validation for VM images",
-    "link": "https://azure.microsoft.com/updates?id=581249",
-    "description": "Azure Artifact Validation, in public preview, lets VM image publishers and enterprise platform teams run Azure's certification-grade quality and security checks on their images in their own Azure subscriptions, at any point in the build process.Previously",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: VM adaptive placement",
-    "link": "https://azure.microsoft.com/updates?id=581244",
-    "description": "VM adaptive placement, now in public preview, helps increase Azure VM deployment success when capacity is constrained.With a standard VM create, you specify one exact size, and the deployment fails if that size isn't available. With adaptive placement, yo",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Discover Data Guardian from Sovereign Control Panel",
-    "link": "https://azure.microsoft.com/updates?id=581226",
-    "description": "Customers can now discover Data Guardian directly from the Sovereign Control Panel, now in Public Preview. Data Guardian provides enhanced operational oversight of qualifying remote access by Microsoft engineers to in-scope production systems in the EU da",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Announcing: Production Touch Ledger (PTL) Assessment Report",
-    "link": "https://azure.microsoft.com/updates?id=581221",
-    "description": "The Production Touch Ledger (PTL) Assessment Report is now available. Capgemini, an independent third party, has validated the design of PTL for its ability to preserve the completeness, tamper-evidence, and non-repudiation of production-access records. T",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Sovereign Control Panel",
-    "link": "https://azure.microsoft.com/updates?id=581220",
-    "description": "Sovereign Control Panel is now available in Public Preview. Sovereign Control Panel is an Azure portal experience designed to help organizations assess and continuously monitor their sovereignty posture, understand the evidence behind identified gaps, and",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In development] Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors (DCasv7 and ECasv7 series)",
-    "link": "https://azure.microsoft.com/updates?id=581199",
-    "description": "Azure's next-generation confidential VMs, the DCasv7, DCadsv7, DCalsv7, DCaldsv7, ECasv7 and ECadsv7 series, are now in private preview. Built on 5th Gen AMD EPYC processors with AMD SEV-SNP, they protect data while it's being processed by isolating each ",
     "pubDate": "2026-11-17T20:00:32.000Z",
     "source": "Azure Updates"
   }
