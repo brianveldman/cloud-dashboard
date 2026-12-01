@@ -1,5 +1,19 @@
 [
   {
+    "title": "[In preview] Public Preview: PITR Immutability",
+    "link": "https://azure.microsoft.com/updates?id=582185",
+    "description": "PITR Immutability enhances data protection in Azure Database for PostgreSQL by preventing point-in-time recovery backups from being deleted or modified during the configured retention period, helping ensure your backups remain available when you need them",
+    "pubDate": "2026-11-30T22:16:45.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "[Launched] Generally Available: Support for Up to Four Geo-Replicas with Hyperscale",
+    "link": "https://azure.microsoft.com/updates?id=582195",
+    "description": "Azure SQL Database Hyperscale now supports up to four geo-replicas to provide more flexibility for disaster recovery, regional scale-out, and migration scenarios.Learn\r\nmore.  ",
+    "pubDate": "2026-11-30T21:03:47.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "[Launched] Generally Available: Major Version Upgrade Validation for 8.0 to 8.4 – Azure Database for MySQL",
     "link": "https://azure.microsoft.com/updates?id=582067",
     "description": "Adds validation to major version upgrades from MySQL 8.0 to 8.4 so problems are caught before the upgrade starts, not during it. The checks look for things 8.4 no longer supports, such as removed or changed server parameters, the mysql_native_password aut",
@@ -682,20 +696,6 @@
     "title": "[In development] Private Preview: Azure confidential VMs on 5th Gen AMD EPYC processors (DCasv7 and ECasv7 series)",
     "link": "https://azure.microsoft.com/updates?id=581199",
     "description": "Azure's next-generation confidential VMs, the DCasv7, DCadsv7, DCalsv7, DCaldsv7, ECasv7 and ECadsv7 series, are now in private preview. Built on 5th Gen AMD EPYC processors with AMD SEV-SNP, they protect data while it's being processed by isolating each ",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In development] Private Preview: Project Nova",
-    "link": "https://azure.microsoft.com/updates?id=581193",
-    "description": "Project NOVA enables independent verification of specific claims without revealing the underlying data. Across regulated industries, organizations need to establish trust while protecting confidential information. Project Nova explores how zero-knowledge ",
-    "pubDate": "2026-11-17T20:00:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Azure Policy support for Azure HorizonDB",
-    "link": "https://azure.microsoft.com/updates?id=581180",
-    "description": "Azure Policy support for Azure\r\nHorizonDB is now available in preview, helping you apply governance and\r\nobservability standards consistently across your HorizonDB deployments.\r\nWith the new built-in policy, you can automatically deploy diagnostic settings\r\nf",
     "pubDate": "2026-11-17T20:00:32.000Z",
     "source": "Azure Updates"
   }
