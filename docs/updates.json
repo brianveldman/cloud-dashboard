@@ -1,5 +1,12 @@
 [
   {
+    "title": "[In preview] Public Preview: Shared capacity in Azure Virtual Network routing appliance ",
+    "link": "https://azure.microsoft.com/updates?id=582395",
+    "description": "Shared capacity\r\nfor Azure Virtual Network routing appliance is now available in public\r\npreview, enabling customers to share provisioned network bandwidth across\r\nmultiple routing appliances within the same Azure region. Instead of reserving\r\ndedicated bandw",
+    "pubDate": "2026-12-02T17:19:07.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "Threat actors use AI-assisted framework to target Linux systems",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
     "description": "<p>Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/\">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -193,13 +200,6 @@
     "link": "https://azure.microsoft.com/updates?id=581303",
     "description": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces the need to cre",
     "pubDate": "2026-11-24T16:49:39.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Native A2A passthrough for hosted agents in Foundry Agent Service",
-    "link": "https://azure.microsoft.com/updates?id=581313",
-    "description": "Bring your existing Agent2Agent (A2A) agents to Agent Service without a protocol conversion layer.Previously, Agent Service converted incoming A2A requests to the Responses protocol. With A2A passthrough, Agent Service forwards native A2A requests directl",
-    "pubDate": "2026-11-24T16:48:25.000Z",
     "source": "Azure Updates"
   },
   {
