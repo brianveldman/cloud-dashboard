@@ -1,5 +1,12 @@
 [
   {
+    "title": "Threat actors use AI-assisted framework to target Linux systems",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
+    "description": "<p>Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/\">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-01T22:34:57.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
     "link": "https://azure.microsoft.com/updates?id=582081",
     "description": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=580916",
     "description": "Running AI agents that execute untrusted, model-generated code requires isolated environments for each session. Today, teams building on Kubernetes assemble their own sandbox lifecycle, storage, and warm-up logic, adding operational overhead and making us",
     "pubDate": "2026-11-17T20:15:03.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: IBM Spectrum LSF integration with Azure Compute Fleet",
-    "link": "https://azure.microsoft.com/updates?id=581259",
-    "description": "IBM Spectrum LSF integrates with Azure Compute Fleet for elastic, cost-efficient HPC workload orchestration.The IBM LSF Resource Connector for Azure Compute Fleet provisions and releases compute capacity based on workload demand. Extend on-premises LSF en",
-    "pubDate": "2026-11-17T20:00:32.000Z",
     "source": "Azure Updates"
   }
 ]
