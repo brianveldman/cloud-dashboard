@@ -1,5 +1,19 @@
 [
   {
+    "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
+    "link": "https://azure.microsoft.com/updates?id=582683",
+    "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and ",
+    "pubDate": "2026-12-03T17:00:34.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "What’s new in Microsoft Security: December 2026",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
+    "description": "<p>This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/\">What&#8217;s new in Microsoft Security: December 2026</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-03T17:00:00.000Z",
+    "source": "Security"
+  },
+  {
     "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
     "description": "<p>Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/\">Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -683,20 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=580694",
     "description": "AI Security, a new add-on for Azure\r\nFirewall Premium, is now in public preview. Announced at Microsoft Ignite, it\r\nintroduces five capabilities to help you protect AI applications, safeguard\r\nsensitive data, strengthen malware and application defenses, and ",
     "pubDate": "2026-11-17T20:27:29.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Bastion RDP and SSH vision",
-    "link": "https://azure.microsoft.com/updates?id=580699",
-    "description": "Azure Bastion RDP and SSH\r\nvision is now in public preview, bringing AI-assisted review to recorded\r\nprivileged sessions. Security and operations teams can use session summaries\r\nand insights into noteworthy and risky activity to understand administrative\r\nac",
-    "pubDate": "2026-11-17T20:25:18.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure API Management Application",
-    "link": "https://azure.microsoft.com/updates?id=581277",
-    "description": "The Applications feature in Azure API Management is now available in public preview to all customers, with no sign-up or registration required.Applications provide a streamlined way to organize APIs around consuming applications and manage application-lev",
-    "pubDate": "2026-11-17T20:15:03.000Z",
     "source": "Azure Updates"
   }
 ]
