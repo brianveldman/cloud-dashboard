@@ -1,5 +1,12 @@
 [
   {
+    "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
+    "link": "https://azure.microsoft.com/updates?id=582734",
+    "description": "Azure Application Gateway now\r\nlets you disable gateway-identifying information in the Server HTTP response\r\nheader and default error pages. This capability gives customers\r\ngreater control over the infrastructure details exposed to clients, helping\r\nalign Ap",
+    "pubDate": "2026-12-03T19:21:32.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "[In preview] Public Preview: Managed At-Scale OpenTelemetry Data Collection using Azure Monitor pipeline",
     "link": "https://azure.microsoft.com/updates?id=582683",
     "description": "Managed collection of OpenTelemetry (OTel) data at scale is now available in public preview in Azure Monitor pipeline. OpenTelemetry gives teams a common standard for instrumentation, but collecting that telemetry at scale has typically meant running and ",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=580689",
     "description": "Azure Adaptive Virtual Patching\r\nintroduces an AI-orchestrated Adaptive Shield designed to reduce exposure to\r\nnew, emerging, and newly disclosed zero-day vulnerabilities while customers\r\ntest and deploy software patches. The initial workload focus is Linux ",
     "pubDate": "2026-11-17T20:29:13.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: AI Security add-on for Azure Firewall Premium",
-    "link": "https://azure.microsoft.com/updates?id=580694",
-    "description": "AI Security, a new add-on for Azure\r\nFirewall Premium, is now in public preview. Announced at Microsoft Ignite, it\r\nintroduces five capabilities to help you protect AI applications, safeguard\r\nsensitive data, strengthen malware and application defenses, and ",
-    "pubDate": "2026-11-17T20:27:29.000Z",
     "source": "Azure Updates"
   }
 ]
