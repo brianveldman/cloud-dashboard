@@ -35,6 +35,13 @@
     "source": "Azure Updates"
   },
   {
+    "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+    "link": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+    "description": "<p>Customers need cloud and AI capabilities that can adapt, including environments where connectivity is limited and critical operations must continue.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/\">From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-02T17:00:00.000Z",
+    "source": "Azure Blog"
+  },
+  {
     "title": "Threat actors use AI-assisted framework to target Linux systems",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
     "description": "<p>Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/\">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=580684",
     "description": "Agent Grid is now in public preview, bringing identity-based Zero\r\nTrust network security to AI agents on supported Azure environments. Security\r\nteams can govern communications among agents, models, tools, and external\r\nservices through centrally managed po",
     "pubDate": "2026-11-17T20:47:31.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Adaptive Virtual Patching",
-    "link": "https://azure.microsoft.com/updates?id=580689",
-    "description": "Azure Adaptive Virtual Patching\r\nintroduces an AI-orchestrated Adaptive Shield designed to reduce exposure to\r\nnew, emerging, and newly disclosed zero-day vulnerabilities while customers\r\ntest and deploy software patches. The initial workload focus is Linux ",
-    "pubDate": "2026-11-17T20:29:13.000Z",
     "source": "Azure Updates"
   }
 ]
