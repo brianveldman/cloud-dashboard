@@ -63,6 +63,13 @@
     "source": "Security"
   },
   {
+    "title": "Get ready to co-sell in Teams",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#5",
+    "description": "Workspace: General • Announced: December 1",
+    "pubDate": "2026-12-01T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
     "title": "Ready-to-use campaigns for SMB customers",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#4",
     "description": "Workspace: General • Announced: December 1",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=580684",
     "description": "Agent Grid is now in public preview, bringing identity-based Zero\r\nTrust network security to AI agents on supported Azure environments. Security\r\nteams can govern communications among agents, models, tools, and external\r\nservices through centrally managed po",
     "pubDate": "2026-11-17T20:47:31.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Adaptive Virtual Patching",
-    "link": "https://azure.microsoft.com/updates?id=580689",
-    "description": "Azure Adaptive Virtual Patching\r\nintroduces an AI-orchestrated Adaptive Shield designed to reduce exposure to\r\nnew, emerging, and newly disclosed zero-day vulnerabilities while customers\r\ntest and deploy software patches. The initial workload focus is Linux ",
-    "pubDate": "2026-11-17T20:29:13.000Z",
     "source": "Azure Updates"
   }
 ]
