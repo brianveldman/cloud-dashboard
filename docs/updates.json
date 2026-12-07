@@ -1,5 +1,12 @@
 [
   {
+    "title": "[Launched] Generally Available: Terraform support for Azure HorizonDB ",
+    "link": "https://azure.microsoft.com/updates?id=578291",
+    "description": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows.  With this support, you can:  Define supported Azure HorizonDB resources ",
+    "pubDate": "2026-12-07T16:52:26.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "[Launched] Generally Available: Configure server information exposure in Azure Application Gateway",
     "link": "https://azure.microsoft.com/updates?id=582734",
     "description": "Azure Application Gateway now\r\nlets you disable gateway-identifying information in the Server HTTP response\r\nheader and default error pages. This capability gives customers\r\ngreater control over the infrastructure details exposed to clients, helping\r\nalign Ap",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=579206",
     "description": "This capability enables secure connectivity between\r\nresources protected by different network security perimeters, while maintaining\r\nstrong perimeter-based access controls. With this release, customers can confidently adopt network\r\nsecurity perimeter acros",
     "pubDate": "2026-11-17T20:51:13.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Agent Grid helping secure AI agent communications",
-    "link": "https://azure.microsoft.com/updates?id=580684",
-    "description": "Agent Grid is now in public preview, bringing identity-based Zero\r\nTrust network security to AI agents on supported Azure environments. Security\r\nteams can govern communications among agents, models, tools, and external\r\nservices through centrally managed po",
-    "pubDate": "2026-11-17T20:47:31.000Z",
     "source": "Azure Updates"
   }
 ]
