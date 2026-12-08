@@ -1,5 +1,12 @@
 [
   {
+    "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
+    "link": "https://azure.microsoft.com/updates?id=582662",
+    "description": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
+    "pubDate": "2026-12-08T18:30:10.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "Microsoft 365 data residency update",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#7",
     "description": "Workspace: General • Announced: December 8",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=574163",
     "description": "You can now configure backup retention for your Azure HorizonDB deployments from 1 to 35 days, giving you greater flexibility to align backup retention with your application and data protection requirements.  Choose the retention period that best fits you",
     "pubDate": "2026-11-17T23:46:26.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Throughput buckets in Azure Cosmos DB ",
-    "link": "https://azure.microsoft.com/updates?id=571488",
-    "description": "We're excited to announce the general availability of throughput buckets in Azure Cosmos DB. You can manage the resource consumption of multiple workloads using the same container by limiting the maximum throughput a workload can consume. You may need to ",
-    "pubDate": "2026-11-17T23:44:26.000Z",
     "source": "Azure Updates"
   }
 ]
