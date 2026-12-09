@@ -1,5 +1,12 @@
 [
   {
+    "title": "ClickFix campaign targets crypto users with AI coding agent",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
+    "description": "<p>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/\">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-08T19:31:32.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
     "link": "https://azure.microsoft.com/updates?id=582662",
     "description": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=574168",
     "description": "Geo-redundant backup and restore for Azure HorizonDB is now available. You can use geo-redundant backups to strengthen data protection and restore your HorizonDB deployment in another Azure region when needed.  With this capability, you have an additional",
     "pubDate": "2026-11-17T23:47:55.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Generally Available: Customize backup retention from 1 to 35 days in Azure HorizonDB",
-    "link": "https://azure.microsoft.com/updates?id=574163",
-    "description": "You can now configure backup retention for your Azure HorizonDB deployments from 1 to 35 days, giving you greater flexibility to align backup retention with your application and data protection requirements.  Choose the retention period that best fits you",
-    "pubDate": "2026-11-17T23:46:26.000Z",
     "source": "Azure Updates"
   }
 ]
