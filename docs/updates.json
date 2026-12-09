@@ -1,5 +1,12 @@
 [
   {
+    "title": "MPA Country-Specific Provisions updates",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#9",
+    "description": "Workspace: General • Announced: December 9",
+    "pubDate": "2026-12-09T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
     "title": "ClickFix campaign targets crypto users with AI coding agent",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
     "description": "<p>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/\">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -12,6 +19,13 @@
     "description": "Microsoft announces the opening of its cloud region in Taiwan to accelerate digital transformation and AI innovation. The Taiwan North region provides Taiwanese customers with local, secure cloud infrastructure, supporting local data residency, low latenc",
     "pubDate": "2026-12-08T18:30:10.000Z",
     "source": "Azure Updates"
+  },
+  {
+    "title": "30% Copilot promo for Education in CSP",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#8",
+    "description": "Workspace: General • Announced: December 8",
+    "pubDate": "2026-12-08T12:00:00.000Z",
+    "source": "Partner Center Announcements"
   },
   {
     "title": "Microsoft 365 data residency update",
@@ -683,20 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=579595",
     "description": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Intel and AMD V5 diskless compute. These new options expand the v5 compute portfolio with General Purpose and Memory Optimized SKUs that do not include local temporary",
     "pubDate": "2026-11-17T23:51:44.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Cobalt 200 compute for Azure Database for PostgreSQL ",
-    "link": "https://azure.microsoft.com/updates?id=579585",
-    "description": "Azure Database for PostgreSQL Flexible Server is announcing the general availability of Cobalt 200 ARM-based compute. Cobalt 200 expands the Flexible Server compute portfolio with Microsoft-designed ARM64-based compute, giving you an additional architectu",
-    "pubDate": "2026-11-17T23:50:40.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Geo-redundant backup and restore for Azure HorizonDB",
-    "link": "https://azure.microsoft.com/updates?id=574168",
-    "description": "Geo-redundant backup and restore for Azure HorizonDB is now available. You can use geo-redundant backups to strengthen data protection and restore your HorizonDB deployment in another Azure region when needed.  With this capability, you have an additional",
-    "pubDate": "2026-11-17T23:47:55.000Z",
     "source": "Azure Updates"
   }
 ]
