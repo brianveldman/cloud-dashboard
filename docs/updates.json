@@ -1,5 +1,12 @@
 [
   {
+    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
+    "description": "<p>Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/\">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-11T21:40:18.000Z",
+    "source": "Security"
+  },
+  {
     "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
     "description": "<p>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/\">ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -40,13 +47,6 @@
     "description": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
     "pubDate": "2026-12-09T18:13:23.000Z",
     "source": "Azure Updates"
-  },
-  {
-    "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-    "link": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-    "description": "<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/\">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
-    "pubDate": "2026-12-09T18:00:00.000Z",
-    "source": "Azure Blog"
   },
   {
     "title": "MPA Country-Specific Provisions updates",
@@ -378,13 +378,6 @@
     "source": "Security"
   },
   {
-    "title": "Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/",
-    "description": "<p>We're honored to share that Microsoft has been named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security, for the second consecutive year.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/25/microsoft-named-a-leader-in-the-2026-gartner-magic-quadrant-for-email-security/\">Microsoft named a Leader in the 2026 Gartner® Magic Quadrant™ for Email Security</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-11-25T17:15:00.000Z",
-    "source": "Security"
-  },
-  {
     "title": "Ignite recap: AI Business Solutions",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#40",
     "description": "Workspace: General • Announced: November 25",
@@ -697,6 +690,13 @@
     "link": "https://azure.microsoft.com/updates?id=581645",
     "description": "A new Azure Databricks environment is now available in Beta on\r\nMicrosoft Azure Government. It brings the modern data and AI platform from\r\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\r\nfirst-party Azure service. The Beta in",
     "pubDate": "2026-11-18T18:01:03.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "[Launched] Generally Available: Cross-subscription backup for Azure Virtual Machines in Azure Backup",
+    "link": "https://azure.microsoft.com/updates?id=581048",
+    "description": "Azure Backup now supports cross-subscription backup for Azure Virtual Machines, enabling customers to protect VMs using a Recovery Services vault located in a different Azure subscription within the same tenant.This capability allows organizations to cent",
+    "pubDate": "2026-11-18T18:00:04.000Z",
     "source": "Azure Updates"
   }
 ]
