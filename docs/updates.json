@@ -1,5 +1,12 @@
 [
   {
+    "title": "Azure Storage experiencing issues across multiple regions",
+    "link": "https://azure.status.microsoft/en-us/status/",
+    "description": "<p><strong>What happened</strong></p><p>Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.</p><p><strong>What we currently understand</strong></p><p>Our investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent, is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.</p><p>Our initial analysis has found no evidence of a cybersecurity event, though we have identified indications of memory corruption within the agent. Based on the timing of the issue and a drop in new failures after we paused deployments, the failures appear linked to a recent software or configuration change. We have not yet confirmed the specific change or underlying root cause, and our investigation is ongoing.</p><p><strong>Mitigation and recovery</strong></p><p>Since our previous update, we have confirmed that the rate of new server failures has stabilized following the pause of deployment activity across our standard deployment systems.</p><p>We have also made progress validating our recovery procedure. This involves clearing the affected Host Agent's internal state, restarting the agent, and resetting the health status of the underlying server. The procedure has successfully restored several affected servers, which have remained healthy following recovery. We are now working to automate and apply this procedure across the affected infrastructure in parallel. This is an important step toward restoring service at scale, although recovery of individual servers does not necessarily mean the storage resources they support are immediately available.</p><p>We are beginning to observe infrastructure recovery, but some storage resources remain unavailable and customers may continue to experience failures.</p><p><strong>Next steps</strong></p><p>Our immediate priority is scaling the validated recovery procedure while continuing to investigate the underlying cause of the Host Agent failures.</p><p>Although we have made progress, we do not yet have a reliable estimate for full service restoration. We expect to gain greater confidence in the recovery timeline as we validate the procedure across more affected infrastructure. We will continue to share updates as recovery progresses.</p>",
+    "pubDate": "2026-12-13T18:00:00.000Z",
+    "source": "Azure Status"
+  },
+  {
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
     "description": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=581604",
     "description": "Announcing the public preview\r\nof the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front\r\nDoor Premium. AI crawlers and agents visit your site for different reasons,\r\nand you may want to allow some but not others. Robots.txt only works wh",
     "pubDate": "2026-11-18T18:27:29.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
-    "link": "https://azure.microsoft.com/updates?id=581645",
-    "description": "A new Azure Databricks environment is now available in Beta on\r\nMicrosoft Azure Government. It brings the modern data and AI platform from\r\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\r\nfirst-party Azure service. The Beta in",
-    "pubDate": "2026-11-18T18:01:03.000Z",
     "source": "Azure Updates"
   }
 ]
