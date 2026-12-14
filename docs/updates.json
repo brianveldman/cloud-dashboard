@@ -1,5 +1,12 @@
 [
   {
+    "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
+    "link": "https://azure.microsoft.com/updates?id=580100",
+    "description": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
+    "pubDate": "2026-12-14T18:39:50.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
     "description": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -49,6 +56,27 @@
     "source": "Partner Center Announcements"
   },
   {
+    "title": "Get started with security architecture design",
+    "link": "https://learn.microsoft.com/azure/architecture/security/security-get-started",
+    "description": "Get an overview of Azure security technologies and security architecture design, including solution ideas and reference architectures.",
+    "pubDate": "2026-12-09T22:45:14.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "DevSecOps on Azure Kubernetes Service (AKS)",
+    "link": "https://learn.microsoft.com/azure/architecture/guide/devsecops/devsecops-on-aks",
+    "description": "Learn how DevSecOps helps you incorporate security best practices from the start of software development and throughout the software deployment life cycle (SDLC).",
+    "pubDate": "2026-12-09T22:45:14.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Certificate life cycle management on Azure",
+    "link": "https://learn.microsoft.com/azure/architecture/example-scenario/certificate-lifecycle/index",
+    "description": "Learn how to create an infrastructure and workflow to automate the renewal process for certificates issued by a nonintegrated certification authority (CA).",
+    "pubDate": "2026-12-09T22:45:14.000Z",
+    "source": "Azure Architecture"
+  },
+  {
     "title": "[In preview] Public Preview: PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL",
     "link": "https://azure.microsoft.com/updates?id=582477",
     "description": "We’re excited to announce PostgreSQL 19 support for the AI extension stack on Azure Database for PostgreSQL Flexible Server: azure_ai, pg_diskann, Apache AGE, and pgvector. Together, these extensions help you connect to AI models, generate and work with e",
@@ -61,6 +89,55 @@
     "description": "<p>Azure Storage is becoming the memory for AI. See what we announced at Microsoft Ignite 2026, from Azure Blob Storage Turbo tier and Blob over RDMA for GPUs to durable agent memory, Azure Elastic SAN Next Generation, and Azure Files scale for cloud-native and mission-critical workloads.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/\">Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
     "pubDate": "2026-12-09T18:00:00.000Z",
     "source": "Azure Blog"
+  },
+  {
+    "title": "Design a secure research environment for regulated data",
+    "link": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/secure-compute-for-research",
+    "description": "Learn how to design an architecture on Azure for a regulated environment that allows researchers to access sensitive data.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Baseline architecture for an Azure Kubernetes Service (AKS) cluster",
+    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/containers/aks/baseline-aks",
+    "description": "Learn about the reference architecture for the recommended baseline infrastructure that deploys an Azure Kubernetes Service (AKS) cluster.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Baseline highly available zone-redundant web application",
+    "link": "https://learn.microsoft.com/azure/architecture/web-apps/app-service/architectures/baseline-zone-redundant",
+    "description": "Learn about a baseline reference architecture for a network secured, highly available, and zone-redundant Azure App Service web application.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Azure VPN Gateway site-to-site connectivity for hybrid networks",
+    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/hybrid-networking/hybrid-vpn-connectivity",
+    "description": "This architecture shows how to establish encrypted layer-3 connectivity between your on-premises network and Azure virtual networks by using Azure VPN Gateway.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Troubleshoot a hybrid VPN connection",
+    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/hybrid-networking/troubleshoot-vpn",
+    "description": "Learn tips for how to troubleshoot a VPN gateway connection between an on-premises network and Azure.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Run a Linux VM on Azure",
+    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/n-tier/linux-vm",
+    "description": "Learn about best practices for running a Linux virtual machine on Azure, which requires some extra components, including networking and storage resources.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Global routing redundancy for mission-critical web applications",
+    "link": "https://learn.microsoft.com/azure/architecture/guide/networking/global-web-applications/overview",
+    "description": "Learn how to develop highly resilient global web applications.",
+    "pubDate": "2026-12-09T13:43:06.000Z",
+    "source": "Azure Architecture"
   },
   {
     "title": "MPA Country-Specific Provisions updates",
@@ -84,6 +161,13 @@
     "source": "Azure Updates"
   },
   {
+    "title": "Access Foundry Models and other language models through a gateway",
+    "link": "https://learn.microsoft.com/azure/architecture/ai-ml/guide/generative-ai-gateway",
+    "description": "Understand how implementing a gateway helps manage access to Foundry Models more securely and efficiently.",
+    "pubDate": "2026-12-08T17:32:56.000Z",
+    "source": "Azure Architecture"
+  },
+  {
     "title": "30% Copilot promo for Education in CSP",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#8",
     "description": "Workspace: General • Announced: December 8",
@@ -96,6 +180,13 @@
     "description": "Workspace: General • Announced: December 8",
     "pubDate": "2026-12-08T12:00:00.000Z",
     "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Moodle deployment with Azure NetApp Files",
+    "link": "https://learn.microsoft.com/azure/architecture/example-scenario/file-storage/moodle-azure-netapp-files",
+    "description": "Deploy Moodle by using Azure NetApp Files for a resilient solution that provides high-throughput, low-latency access to scalable shared storage.",
+    "pubDate": "2026-12-07T23:11:59.000Z",
+    "source": "Azure Architecture"
   },
   {
     "title": "[Launched] Generally Available: Post-quantum TLS key exchange for Azure App Service and Azure Functions",
@@ -117,6 +208,13 @@
     "description": "Azure HorizonDB adds native support in the Azure Provider for Terraform, enabling you to provision and manage HorizonDB resources using declarative infrastructure-as-code workflows.  With this support, you can:  Define supported Azure HorizonDB resources ",
     "pubDate": "2026-12-07T16:52:26.000Z",
     "source": "Azure Updates"
+  },
+  {
+    "title": "Blue-green deployment of AKS clusters",
+    "link": "https://learn.microsoft.com/azure/architecture/guide/aks/blue-green-deployment-for-aks",
+    "description": "Learn how to deploy AKS clusters using a blue-green strategy.",
+    "pubDate": "2026-12-07T15:20:19.000Z",
+    "source": "Azure Architecture"
   },
   {
     "title": "Prepare for SMS and voice retirement",
@@ -600,103 +698,5 @@
     "description": "Workspace: General • Announced: November 23",
     "pubDate": "2026-11-23T12:00:00.000Z",
     "source": "Partner Center Announcements"
-  },
-  {
-    "title": "[Launched] Generally Available: Governance policy guidance in Foundry Canvas and VS Code",
-    "link": "https://azure.microsoft.com/updates?id=581463",
-    "description": "Microsoft Foundry governance guidance is now available in Foundry Canvas and the Foundry Toolkit for Visual Studio Code. As developers build agents, both experiences surface relevant policies for agent types, models, toolboxes, and guardrails, with warnin",
-    "pubDate": "2026-11-21T00:45:13.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Microsoft Copilot harness support in Foundry Toolkit for VS Code",
-    "link": "https://azure.microsoft.com/updates?id=581468",
-    "description": "Agent Builder in Microsoft Foundry Toolkit for Visual Studio Code supports prompt agents that use the Microsoft Copilot harness in public preview. Developers can configure tools and skills, edit local YAML definitions, deploy changes to Foundry, and run d",
-    "pubDate": "2026-11-21T00:43:13.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Retirement: Support for Azure Functions OpenAI Extension ends on April 20, 2027",
-    "link": "https://azure.microsoft.com/updates?id=579952",
-    "description": "Support for Azure Functions OpenAI extension will end on April 20, 2027. Please migrate to OpenAI, Microsoft Foundry, or Azure AI Search SDKs directly, depending on your scenario, by that date.   Until you migrate to the appropriate scenario SDK, .NET app",
-    "pubDate": "2026-11-20T23:16:31.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Programmed Training in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581713",
-    "description": "Programmed Training, an API for building your own post-training loop over open-weight models, is available in public preview in Microsoft Foundry. Access is available by request through the preview sign-up form.Managed training jobs work well when you onl",
-    "pubDate": "2026-11-20T22:58:28.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Multi-turn evaluation in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581746",
-    "description": "Multi-turn evaluation is now in public preview in Microsoft Foundry. You can assess complete agent conversations against your quality standards, not only individual responses.A response can look correct on its own and still be part of a conversation that ",
-    "pubDate": "2026-11-20T22:56:51.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Firewall for Containers",
-    "link": "https://azure.microsoft.com/updates?id=581963",
-    "description": "Azure Firewall for Containers\r\nextends Azure Firewall protection to containerized workloads, providing a\r\ncentralized approach to securing network traffic for container environments.\r\nCustomers can use Azure Firewall capabilities as part of their container n",
-    "pubDate": "2026-11-20T20:05:17.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Attain a Solution Partner designation for Windows devices",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#35",
-    "description": "Workspace: General • Announced: November 20",
-    "pubDate": "2026-11-20T12:00:00.000Z",
-    "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Announcing: Multiparty private offers in Microsoft Marketplace expands to Malaysia and Saudi Arabia",
-    "link": "https://azure.microsoft.com/updates?id=580700",
-    "description": "Multiparty private offers give Microsoft partners a way to procure third-party cloud and AI solutions for customers through Marketplace. Software companies can expand into new markets by working with partners that bring established customer relationships,",
-    "pubDate": "2026-11-20T00:00:14.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Soft delete in Azure Compute Gallery ",
-    "link": "https://azure.microsoft.com/updates?id=581907",
-    "description": "Soft delete in Azure Compute Gallery is now generally available, so you can recover image versions that were deleted by accident. You can set a retention period of 7 to 365 days. During retention, you can still deploy from soft-deleted images (API version",
-    "pubDate": "2026-11-19T23:47:55.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: PostgreSQL 19 on Azure Database for PostgreSQL  ",
-    "link": "https://azure.microsoft.com/updates?id=574587",
-    "description": "You can now try PostgreSQL 19 in public preview on Azure Database for PostgreSQL – Flexible Server in the East Asia region. With this preview, you can provision new PostgreSQL 19 servers through the Azure portal and Azure CLI, enabling you to test major v",
-    "pubDate": "2026-11-19T23:25:49.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Zone resilience for Azure VMs",
-    "link": "https://azure.microsoft.com/updates?id=581254",
-    "description": "Zone resilience for Azure VMs, now in public preview, lets you recover an eligible zonal VM in another availability zone in the same region, retaining the existing VM resource and configuration.ZRS managed disks replicate data synchronously across zones b",
-    "pubDate": "2026-11-19T20:34:19.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Database Agent for Azure Database for PostgreSQL ",
-    "link": "https://azure.microsoft.com/updates?id=579579",
-    "description": "Database Agent helps you detect, understand, and respond to database health and performance issues more quickly in Azure Database for PostgreSQL. It proactively monitors database health to identify issues, brings together database metrics, configuration, ",
-    "pubDate": "2026-11-19T17:25:28.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: AI bot ruleset for Azure Front Door Premium WAF",
-    "link": "https://azure.microsoft.com/updates?id=581604",
-    "description": "Announcing the public preview\r\nof the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front\r\nDoor Premium. AI crawlers and agents visit your site for different reasons,\r\nand you may want to allow some but not others. Robots.txt only works wh",
-    "pubDate": "2026-11-18T18:27:29.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
-    "link": "https://azure.microsoft.com/updates?id=581645",
-    "description": "A new Azure Databricks environment is now available in Beta on\r\nMicrosoft Azure Government. It brings the modern data and AI platform from\r\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\r\nfirst-party Azure service. The Beta in",
-    "pubDate": "2026-11-18T18:01:03.000Z",
-    "source": "Azure Updates"
   }
 ]
