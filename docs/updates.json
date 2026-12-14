@@ -1,12 +1,5 @@
 [
   {
-    "title": "Azure Storage experiencing issues across multiple regions",
-    "link": "https://azure.status.microsoft/en-us/status/",
-    "description": "<p><strong>What happened</strong></p><p>Starting at approximately 17:30 UTC on 13 December 2026, we identified an issue affecting a subset of Azure Storage infrastructure across multiple regions, resulting in some storage resources becoming unavailable and causing failures for customers accessing affected resources. Other Azure services that depend on the impacted storage infrastructure may also experience disruption.</p><p><strong>What we currently understand</strong></p><p>Our investigation has identified failures involving a software component responsible for managing the underlying servers that support Azure Storage. This component, known as the Host Agent (RDAgent), is unexpectedly terminating or failing to start, causing affected servers to enter an unhealthy state and become unavailable to serve storage requests.</p><p>Our initial analysis has found no evidence of a cybersecurity event. We have identified indications of memory corruption within the Host Agent, which may explain why it is failing to start or remain operational.</p><p>Based on the timing of the issue and the reduction in new server failures after deployment activity was paused, we believe the failures may be associated with a recent software or configuration change. However, we have not yet confirmed the specific change or the underlying root cause, and our investigation is continuing.</p><p><strong>Mitigation and recovery</strong></p><p>We continue to observe strong recovery across impacted regions and services, following the broad application of our automated recovery procedure. The activity responsible for triggering the issue has been identified and stopped, and the recovery procedure has now been applied across the impacted storage infrastructure.</p><p>Azure Database for PostgreSQL has largely recovered, while SQL DB, Cosmos DB, and other dependent services continue to report strong improvements in availability. A tail of resources may require additional recovery time or intervention before full mitigation is declared.</p><p><strong>Next steps</strong></p><p>Our immediate priority remains restoring affected storage resources safely and at scale while continuing to investigate the underlying cause of the Host Agent failures.</p><p>We are closely monitoring the rollout procedure as resources and services across regions continue to recover. There is a subset of stamps which need additional investigation and manual recovery effort and are being worked in parallel.</p><p>We will continue to provide more updates on overall recovery status or as events warrant.</p>",
-    "pubDate": "2026-12-13T18:00:00.000Z",
-    "source": "Azure Status"
-  },
-  {
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
     "description": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -697,6 +690,13 @@
     "link": "https://azure.microsoft.com/updates?id=581604",
     "description": "Announcing the public preview\r\nof the AI bot ruleset for Azure Web Application Firewall (WAF) on Azure Front\r\nDoor Premium. AI crawlers and agents visit your site for different reasons,\r\nand you may want to allow some but not others. Robots.txt only works wh",
     "pubDate": "2026-11-18T18:27:29.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "Announcing: The new Azure Databricks on Azure Government is now in Beta",
+    "link": "https://azure.microsoft.com/updates?id=581645",
+    "description": "A new Azure Databricks environment is now available in Beta on\r\nMicrosoft Azure Government. It brings the modern data and AI platform from\r\nglobal Azure to U.S. public sector agencies and their partners, delivered as a\r\nfirst-party Azure service. The Beta in",
+    "pubDate": "2026-11-18T18:01:03.000Z",
     "source": "Azure Updates"
   }
 ]
