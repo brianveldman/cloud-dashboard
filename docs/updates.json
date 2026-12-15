@@ -1,10 +1,24 @@
 [
   {
+    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+    "description": "<p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/\">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-14T18:45:07.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
     "link": "https://azure.microsoft.com/updates?id=580100",
     "description": "Azure Database for PostgreSQL now offers storage autogrow for Premium SSD v2, helping you accommodate growing data volumes without manually resizing storage or interrupting your workload. Unlike Premium SSD, which doubles storage capacity with each automa",
     "pubDate": "2026-12-14T18:39:50.000Z",
     "source": "Azure Updates"
+  },
+  {
+    "title": "Reduce risk from Azure AI fraud",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#13",
+    "description": "Workspace: General • Announced: December 14",
+    "pubDate": "2026-12-14T12:00:00.000Z",
+    "source": "Partner Center Announcements"
   },
   {
     "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
@@ -448,13 +462,6 @@
     "source": "Azure Architecture"
   },
   {
-    "title": "Defending against ARTEX with Microsoft Perception",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/",
-    "description": "<p>ARTEX attacks at machine speed. See how Microsoft Perception turns one threat article into exposure checks, detections, and prioritized fixes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/11/29/defending-against-artex-with-microsoft-perception/\">Defending against ARTEX with Microsoft Perception</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-11-29T18:15:41.000Z",
-    "source": "Security"
-  },
-  {
     "title": "Baseline architecture for an Azure Kubernetes Service (AKS) cluster",
     "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/containers/aks/baseline-aks",
     "description": "Learn about the reference architecture for the recommended baseline infrastructure that deploys an Azure Kubernetes Service (AKS) cluster.",
@@ -691,12 +698,5 @@
     "description": "WAF Insights is now generally available for Azure Front Door Web Application Firewall (WAF). WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate blocked reques",
     "pubDate": "2026-11-23T18:01:19.000Z",
     "source": "Azure Updates"
-  },
-  {
-    "title": "Put Microsoft Ignite insights to work",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#36",
-    "description": "Workspace: General • Announced: November 23",
-    "pubDate": "2026-11-23T12:00:00.000Z",
-    "source": "Partner Center Announcements"
   }
 ]
