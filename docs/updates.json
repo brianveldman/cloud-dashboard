@@ -14,13 +14,6 @@
     "source": "Azure Updates"
   },
   {
-    "title": "The path from AI spend to AI value runs through your infrastructure",
-    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-    "description": "<p>At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/\">The path from AI spend to AI value runs through your infrastructure</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
-    "pubDate": "2026-12-14T17:00:00.000Z",
-    "source": "Azure Blog"
-  },
-  {
     "title": "Reduce risk from Azure AI fraud",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#13",
     "description": "Workspace: General • Announced: December 14",
@@ -697,6 +690,13 @@
     "link": "https://azure.microsoft.com/updates?id=579280",
     "description": "WAF Insights for Azure Application Gateway Web Application Firewall (WAF) is now generally available. WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate block",
     "pubDate": "2026-11-23T18:02:38.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "[Launched] Generally Available: WAF Insights for Azure Front Door",
+    "link": "https://azure.microsoft.com/updates?id=579285",
+    "description": "WAF Insights is now generally available for Azure Front Door Web Application Firewall (WAF). WAF Insights is a built-in experience in the WAF policy that brings WAF logs and metrics together in interactive dashboards, so you can investigate blocked reques",
+    "pubDate": "2026-11-23T18:01:19.000Z",
     "source": "Azure Updates"
   }
 ]
