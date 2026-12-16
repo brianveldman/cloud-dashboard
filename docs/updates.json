@@ -35,13 +35,6 @@
     "source": "Azure Updates"
   },
   {
-    "title": "The path from AI spend to AI value runs through your infrastructure",
-    "link": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-    "description": "<p>At Ignite, Microsoft introduced capabilities across the stack to help organizations manage AI investment.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/\">The path from AI spend to AI value runs through your infrastructure</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
-    "pubDate": "2026-12-14T17:00:00.000Z",
-    "source": "Azure Blog"
-  },
-  {
     "title": "Reduce risk from Azure AI fraud",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#13",
     "description": "Workspace: General • Announced: December 14",
@@ -697,6 +690,13 @@
     "link": "https://azure.microsoft.com/updates?id=577474",
     "description": "The following Azure AI Content Safety preview capabilities will retire on April 30, 2027:Analyze MultimodalCustom categories (rapid), including text and imageConnected containers for Text, Image, and Prompt ShieldsDisconnected containers for Text, ImageEm",
     "pubDate": "2026-11-23T18:11:31.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "[In preview] Public Preview: Azure Database for PostgreSQL enhanced Burstable tier (Basv2) ",
+    "link": "https://azure.microsoft.com/updates?id=574535",
+    "description": "Enhanced Burstable tier (Basv2) builds on the existing burstable model with improved performance predictability and more efficient burst utilization, delivering a better cost-performance balance. Now you can run steady workloads more economically while au",
+    "pubDate": "2026-11-23T18:09:39.000Z",
     "source": "Azure Updates"
   }
 ]
