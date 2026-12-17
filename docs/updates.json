@@ -1,5 +1,12 @@
 [
   {
+    "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+    "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+    "description": "<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/\">Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-16T21:00:00.000Z",
+    "source": "Azure Blog"
+  },
+  {
     "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#16",
     "description": "Workspace: General • Announced: December 16",
@@ -690,13 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=581398",
     "description": "Automatic model selection in AI Gateway uses model router from Microsoft Foundry to rank the models behind a model alias for each request. The gateway combines that ranking with the alias's priorities and weights to select a backend, while its access cont",
     "pubDate": "2026-11-23T20:15:53.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Deploy hosted agents from your own container registry in Foundry Toolkit for VS Code",
-    "link": "https://azure.microsoft.com/updates?id=581478",
-    "description": "Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the ",
-    "pubDate": "2026-11-23T20:13:42.000Z",
     "source": "Azure Updates"
   }
 ]
