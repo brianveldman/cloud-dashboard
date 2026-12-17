@@ -1,5 +1,19 @@
 [
   {
+    "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#16",
+    "description": "Workspace: General • Announced: December 16",
+    "pubDate": "2026-12-16T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Upcoming changes to Microsoft AI purchasing options",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#15",
+    "description": "Workspace: General • Announced: December 16",
+    "pubDate": "2026-12-16T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
     "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
     "description": "<p>Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/\">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -683,20 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=581478",
     "description": "Foundry Toolkit for Visual Studio Code now deploys hosted agents from prebuilt images in customer-managed container registries, including registries other than Azure Container Registry. Choose the matching registry connection in your Foundry project; the ",
     "pubDate": "2026-11-23T20:13:42.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Wildcard domain support in Azure Firewall network rules ",
-    "link": "https://azure.microsoft.com/updates?id=582030",
-    "description": "Wildcard domain support in Azure Firewall network rules is now\r\ngenerally available. This capability enables customers to use wildcard\r\npatterns, such as *.contoso.com, when\r\ndefining FQDN-based network rules. Wildcard support makes it easier to secure desti",
-    "pubDate": "2026-11-23T18:51:31.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Retirement: Azure AI Content Safety selected features will be retired on April 30, 2027",
-    "link": "https://azure.microsoft.com/updates?id=577474",
-    "description": "The following Azure AI Content Safety preview capabilities will retire on April 30, 2027:Analyze MultimodalCustom categories (rapid), including text and imageConnected containers for Text, Image, and Prompt ShieldsDisconnected containers for Text, ImageEm",
-    "pubDate": "2026-11-23T18:11:31.000Z",
     "source": "Azure Updates"
   }
 ]
