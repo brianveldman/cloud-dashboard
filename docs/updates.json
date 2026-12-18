@@ -1,5 +1,19 @@
 [
   {
+    "title": "Accelerating the transition to stronger cryptography",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+    "description": "<p>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Accelerating the transition to stronger cryptography</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-18T17:00:00.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "MDASH helps teams strengthen cryptography in source code",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/",
+    "description": "<p>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/\">MDASH helps teams strengthen cryptography in source code</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-18T17:00:00.000Z",
+    "source": "Security"
+  },
+  {
     "title": "How Project Hyenas found a missing reference in ksmbd",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
     "description": "<p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">How Project Hyenas found a missing reference in ksmbd</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -343,13 +357,6 @@
     "source": "Azure Updates"
   },
   {
-    "title": "What’s new in Microsoft Security: December 2026",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/",
-    "description": "<p>This month’s In the Loop focuses on their practical implications for security, endpoint, and identity teams.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/\">What&#8217;s new in Microsoft Security: December 2026</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-03T17:00:00.000Z",
-    "source": "Security"
-  },
-  {
     "title": "Baseline Microsoft Foundry chat reference architecture",
     "link": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat",
     "description": "Learn how to build network-secured, highly available, and zone-redundant enterprise chat applications by using Microsoft Foundry tools and Azure App Service.",
@@ -362,13 +369,6 @@
     "description": "Learn how to track how customers use your distributed applications and services, trace resource utilization, and monitor health and performance.",
     "pubDate": "2026-12-03T15:37:09.000Z",
     "source": "Azure Architecture"
-  },
-  {
-    "title": "Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/",
-    "description": "<p>Microsoft investigates tampered Q-Dir and DesktopOK installers that deployed Python-based backdoors, enabling persistent remote access to Windows devices.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/02/unpacking-the-softwareok-attack-chain-a-python-rat-and-native-backdoor/\">Unpacking the SoftwareOK attack chain: A Python RAT and native backdoor</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-03T02:34:26.000Z",
-    "source": "Security"
   },
   {
     "title": "Guidance for using Azure Private Link in a multitenant solution",
