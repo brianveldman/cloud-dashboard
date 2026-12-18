@@ -1,5 +1,12 @@
 [
   {
+    "title": "How Project Hyenas found a missing reference in ksmbd",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/",
+    "description": "<p>Microsoft researchers used Project Hyenas to identify and validate a use-after-free vulnerability in the Linux kernel's SMB server.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/\">How Project Hyenas found a missing reference in ksmbd</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-17T21:07:16.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[Launched] Generally Available: Service Tags for Inbound Access Rules in network security perimeter",
     "link": "https://azure.microsoft.com/updates?id=583641",
     "description": "Announcing the GA of 'Service Tags as inbound rules'\r\nsupport for third-party (3P) customers in Azure network security perimeter. Service Tags support for Third-Party (3P) resources in\r\nAzure network security perimeter is now generally available. This capab",
@@ -14,11 +21,32 @@
     "source": "Azure Updates"
   },
   {
+    "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+    "link": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+    "description": "<p>Delivering at scale in the next era of AI relies on purpose-built compute, networking, and datacenter design.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/\">Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-17T17:00:00.000Z",
+    "source": "Azure Blog"
+  },
+  {
     "title": "[In preview] Public Preview: Change Data Capture (CDC) for Azure Database for PostgreSQL elastic clusters ",
     "link": "https://azure.microsoft.com/updates?id=571509",
     "description": "CDC is now available in public preview for elastic clusters in Azure Database for PostgreSQL. You can capture and stream inserts, updates, and deletes from distributed PostgreSQL tables, enabling downstream systems to process incremental changes without r",
     "pubDate": "2026-12-17T16:34:18.000Z",
     "source": "Azure Updates"
+  },
+  {
+    "title": "Nonprofit Microsoft 365 Copilot promotions extended",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#17",
+    "description": "Workspace: General • Announced: December 17",
+    "pubDate": "2026-12-17T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+    "link": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+    "description": "<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/\">Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-16T21:00:00.000Z",
+    "source": "Azure Blog"
   },
   {
     "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
@@ -378,13 +406,6 @@
     "source": "Azure Architecture"
   },
   {
-    "title": "Threat actors use AI-assisted framework to target Linux systems",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/",
-    "description": "<p>Learn how AI-assisted attacks accelerated Linux server intrusions, and how defenders can detect, contain, and mitigate similar activity.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/\">Threat actors use AI-assisted framework to target Linux systems</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-01T22:34:57.000Z",
-    "source": "Security"
-  },
-  {
     "title": "[Launched] Generally Available: Azure Database for MySQL Flexible Server in India South Central",
     "link": "https://azure.microsoft.com/updates?id=582081",
     "description": "Azure Database for MySQL Flexible Server is now generally available in the new India South Central Azure region. Customers in India get a new in-country region to place managed MySQL workloads closer to their users, with more options for data residency an",
@@ -676,27 +697,6 @@
     "link": "https://azure.microsoft.com/updates?id=581368",
     "description": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
     "pubDate": "2026-11-23T21:08:46.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Call model router without a deployment in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581378",
-    "description": "Microsoft Foundry now lets you use model router without deploying it first. In a region that supports model router, set model to auto in a Responses or Chat Completions request to your Foundry resource.By default, Auto uses the Balanced routing mode acros",
-    "pubDate": "2026-11-23T20:32:57.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Use the Messages API with model router in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581383",
-    "description": "Model router in Microsoft Foundry supports the Messages API in public preview. Messages-based applications and coding tools can use automatic model selection while keeping the Anthropic request and response format.Messages requests route only to supported",
-    "pubDate": "2026-11-23T20:31:40.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Use your model deployments with model router in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581388",
-    "description": "Model router in Microsoft Foundry can use your existing model deployments to serve routed requests, in public preview. This helps you use capacity you already have while model router selects a model for each request.After selecting a model, model router f",
-    "pubDate": "2026-11-23T20:29:36.000Z",
     "source": "Azure Updates"
   }
 ]
