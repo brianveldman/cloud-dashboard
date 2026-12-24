@@ -1,5 +1,96 @@
 [
   {
+    "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
+    "description": "<p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\">Behind the prompts: What agentic attackers’ own conversations reveal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-23T22:22:29.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+    "description": "<p>Storm-3429 used valid Ivanti-linked app secrets to sign in to Microsoft Entra tenants and search mailboxes. Learn how to investigate, contain, and recover.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/\">Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-23T03:35:12.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "Defending against a critical JSON.parse vulnerability in Node.js",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/",
+    "description": "<p>CVE-2026-143945 lets unauthenticated attackers crash Node.js apps and, under specific conditions, run code. Learn how to find, patch, and protect affected apps.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/22/defending-against-critical-json-parse-vulnerability-node-js/\">Defending against a critical JSON.parse vulnerability in Node.js</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-23T02:43:08.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/",
+    "description": "<p>Learn how Microsoft Perception and Defender help you counter agentic attacks like ARTEX, from web app pen testing to automated incident remediation.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/meeting-the-pace-of-ai-powered-attacks-new-agentic-defenses-against-artex/\">Meeting the pace of AI-powered attacks: New agentic defenses against ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-22T02:00:00.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "[Launched] Generally Available: Vector data type support in mssql-python",
+    "link": "https://azure.microsoft.com/updates?id=583697",
+    "description": "mssql-python 1.20.0 adds native support for the SQL Server\nvector data type, including float32 and float16 vectors, bulk copy, and Arrow.\nPython applications can read and write embeddings natively instead of as JSON\nstrings, giving them the foundation for",
+    "pubDate": "2026-12-21T17:59:04.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "[Launched] Generally Available: Vector data type support in tedious for Node.js",
+    "link": "https://azure.microsoft.com/updates?id=583702",
+    "description": "The tedious driver for Node.js now supports the SQL Server\nvector data type. Applications can send vector parameters and read vector\ncolumns natively, giving Node.js and TypeScript libraries the foundation to\nsupport vector search on Azure SQL Database an",
+    "pubDate": "2026-12-21T17:58:24.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/",
+    "description": "<p>CyberStrikeAI allows threat actors to execute familiar intrusion techniques with agentic speed and scale. Microsoft examines observed activity and defenses that limit exposure.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/\">Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-21T16:48:41.000Z",
+    "source": "Security"
+  },
+  {
+    "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
+    "link": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
+    "description": "<p>OpenAI's GPT-Ada arrives in Microsoft Foundry in private preview for a select group of customers.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/\">GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-21T14:00:00.000Z",
+    "source": "Azure Blog"
+  },
+  {
+    "title": "CSP Program Guide clarifications take effect January 19, 2027",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#24",
+    "description": "Workspace: General • Announced: December 21",
+    "pubDate": "2026-12-21T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Baseline Microsoft Foundry chat reference architecture",
+    "link": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-chat",
+    "description": "Learn how to build network-secured, highly available, and zone-redundant enterprise chat applications by using Microsoft Foundry tools and Azure App Service.",
+    "pubDate": "2026-12-18T18:35:03.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Baseline Microsoft Foundry chat reference architecture in an Azure landing zone",
+    "link": "https://learn.microsoft.com/azure/architecture/ai-ml/architecture/baseline-microsoft-foundry-landing-zone",
+    "description": "Learn about deploying the baseline Microsoft Foundry, Foundry Agent Service, Azure OpenAI in Foundry Models, and Azure App Service chat architecture in an Azure landing zone.",
+    "pubDate": "2026-12-18T18:35:03.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "[Launched] Generally Available: Azure Databricks Private network gateway",
+    "link": "https://azure.microsoft.com/updates?id=583590",
+    "description": "Private network gateway for Azure Databricks is now generally\navailable. It connects Azure Databricks serverless compute to resources in a\ncustomer's virtual network (VNet), and to networks connected to it, through a\nsingle managed gateway. Customers can ",
+    "pubDate": "2026-12-18T18:22:05.000Z",
+    "source": "Azure Updates"
+  },
+  {
+    "title": "Strengthening security through modernization",
+    "link": "https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/",
+    "description": "<p> Microsoft is accelerating transition to post-quantum cryptography (PQC) across our products and services and working with the industry on standards that protect us all.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/strengthening-security-through-modernization/\">Strengthening security through modernization</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
+    "pubDate": "2026-12-18T17:00:25.000Z",
+    "source": "Azure Blog"
+  },
+  {
     "title": "Accelerating the transition to stronger cryptography",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
     "description": "<p>The move to post-quantum cryptography will be one of the most consequential security transitions our industry has faced.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/\">Accelerating the transition to stronger cryptography</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -12,6 +103,55 @@
     "description": "<p>New cryptographic detection in MDASH helps teams strengthen cryptography in source code, understand the security impact, and plan the transition to post-quantum cryptography.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/\">MDASH helps teams strengthen cryptography in source code</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
     "pubDate": "2026-12-18T17:00:00.000Z",
     "source": "Security"
+  },
+  {
+    "title": "Microsoft 365 A2 and Copilot in Education pricing update",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#23",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "New resources to drive Copilot usage and adoption",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#22",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Create offers quickly with App Advisor",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#21",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Your benefits, simplified",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#20",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Introducing Azure Catalyst",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#19",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Accelerate your Frontier AI readiness",
+    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#18",
+    "description": "Workspace: General • Announced: December 18",
+    "pubDate": "2026-12-18T12:00:00.000Z",
+    "source": "Partner Center Announcements"
+  },
+  {
+    "title": "Get started with security architecture design",
+    "link": "https://learn.microsoft.com/azure/architecture/security/security-get-started",
+    "description": "Get an overview of Azure security technologies and security architecture design, including solution ideas and reference architectures.",
+    "pubDate": "2026-12-17T21:36:26.000Z",
+    "source": "Azure Architecture"
   },
   {
     "title": "How Project Hyenas found a missing reference in ksmbd",
@@ -49,6 +189,20 @@
     "source": "Azure Updates"
   },
   {
+    "title": "Compare AWS and Azure resource management",
+    "link": "https://learn.microsoft.com/azure/architecture/aws-professional/resources",
+    "description": "Compare resource management for Azure and AWS. Learn about the differences between Azure and AWS resource groups. Learn about Azure management interfaces.",
+    "pubDate": "2026-12-17T16:08:50.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Azure for Google Cloud professionals",
+    "link": "https://learn.microsoft.com/azure/architecture/gcp-professional/index",
+    "description": "Learn how Microsoft Azure accounts, services, and resources compare to Google Cloud, and learn the key differences between the two platforms.",
+    "pubDate": "2026-12-17T16:08:50.000Z",
+    "source": "Azure Architecture"
+  },
+  {
     "title": "Nonprofit Microsoft 365 Copilot promotions extended",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#17",
     "description": "Workspace: General • Announced: December 17",
@@ -61,6 +215,34 @@
     "description": "<p>AI has expanded digital sovereignty beyond where data lives. Learn how Microsoft Sovereign Cloud and Intel help organizations apply the right control to every workload and verify that control is working, from silicon to cloud.</p>\n<p>The post <a href=\"https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/\">Sovereignty you can verify: How Microsoft and Intel® build trust into every layer</a> appeared first on <a href=\"https://azure.microsoft.com/en-us/blog\">Microsoft Azure Blog</a>.</p>\n",
     "pubDate": "2026-12-16T21:00:00.000Z",
     "source": "Azure Blog"
+  },
+  {
+    "title": "Manage encryption keys across Azure regions",
+    "link": "https://learn.microsoft.com/azure/architecture/security/multiregion-keys",
+    "description": "Compare multiregion encryption-key approaches that use Azure Key Vault and Key Vault Managed HSM, including shared and independent keys, BYOK, and external key management.",
+    "pubDate": "2026-12-16T18:02:51.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Manage secrets and certificates across Azure regions",
+    "link": "https://learn.microsoft.com/azure/architecture/security/multiregion-secrets-certificates",
+    "description": "Compare regional Azure Key Vault approaches for secrets and certificates. Includes provisioning, renewal, application access, and regional recovery.",
+    "pubDate": "2026-12-16T18:02:51.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Service-specific multiregion recovery requirements for customer-managed keys",
+    "link": "https://learn.microsoft.com/azure/architecture/security/multiregion-service-requirements",
+    "description": "Validate multiregion recovery requirements for customer-managed keys across Azure services and Microsoft 365 before adopting a key-management pattern.",
+    "pubDate": "2026-12-16T18:02:51.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Use Teamcenter PLM with Azure NetApp Files",
+    "link": "https://learn.microsoft.com/azure/architecture/example-scenario/manufacturing/teamcenter-plm-netapp-files",
+    "description": "Learn how to use Azure NetApp Files as a storage solution for Siemens Teamcenter product lifecycle management (PLM).",
+    "pubDate": "2026-12-16T17:44:44.000Z",
+    "source": "Azure Architecture"
   },
   {
     "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
@@ -119,6 +301,20 @@
     "source": "Azure Blog"
   },
   {
+    "title": "Global routing redundancy for mission-critical web applications",
+    "link": "https://learn.microsoft.com/azure/architecture/guide/networking/global-web-applications/overview",
+    "description": "Learn how to develop highly resilient global web applications.",
+    "pubDate": "2026-12-14T15:54:16.000Z",
+    "source": "Azure Architecture"
+  },
+  {
+    "title": "Mission-critical global content delivery",
+    "link": "https://learn.microsoft.com/azure/architecture/guide/networking/global-web-applications/mission-critical-content-delivery",
+    "description": "Learn how to develop highly resilient global HTTP applications when your focus is on content delivery and caching.",
+    "pubDate": "2026-12-14T15:54:16.000Z",
+    "source": "Azure Architecture"
+  },
+  {
     "title": "Reduce risk from Azure AI fraud",
     "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#13",
     "description": "Workspace: General • Announced: December 14",
@@ -126,32 +322,18 @@
     "source": "Partner Center Announcements"
   },
   {
-    "title": "Beyond patching: Protecting your business against AI-enabled attacks like ARTEX",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/",
-    "description": "<p>Attackers are now abusing AI-powered penetration testing frameworks to accelerate cyberattacks. ARTEX, an open-source framework used by both nation-state actors and cybercriminals, belongs to a growing category called agentic offensive frameworks (AOFs). These frameworks use AI agents to plan, adapt, and act with limited human intervention.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/beyond-patching-protecting-your-business-against-ai-enabled-attacks-like-artex/\">Beyond patching: Protecting your business against AI-enabled attacks like ARTEX</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-12T03:20:24.000Z",
-    "source": "Security"
+    "title": "Baseline architecture for an Azure Kubernetes Service (AKS) cluster",
+    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/containers/aks/baseline-aks",
+    "description": "Learn about the reference architecture for the recommended baseline infrastructure that deploys an Azure Kubernetes Service (AKS) cluster.",
+    "pubDate": "2026-12-14T09:37:39.000Z",
+    "source": "Azure Architecture"
   },
   {
-    "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
-    "description": "<p>Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/\">Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-11T21:40:18.000Z",
-    "source": "Security"
-  },
-  {
-    "title": "ShadowWraith & FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/",
-    "description": "<p>To support their objective of gaining long-term access to target systems for intelligence collection, Russian state actor Secret Blizzard extensively uses sophisticated custom .NET-based espionage frameworks that incorporate modular architectures, layered communications, and custom obfuscation to maintain persistence and increase the complexity of analysis and detection.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/11/shadowwraith-frostymorph-reverse-engineering-secret-blizzards-net-arsenal/\">ShadowWraith &amp; FrostyMorph: Reverse engineering Secret Blizzard’s .NET arsenal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-11T17:00:00.000Z",
-    "source": "Security"
-  },
-  {
-    "title": "From first alert to verified outcome: How to operationalize Microsoft Perception",
-    "link": "https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424",
-    "description": "<p>How to operationalize Microsoft Perception in five steps: get ready, start with your SOC, expand into proactive protection, validate your first week, and measure impact.</p>\n<p>The post <a href=\"https://techcommunity.microsoft.com/blog/perception-blog/from-first-alert-to-verified-outcome-how-to-operationalize-microsoft-perception/4580424\">From first alert to verified outcome: How to operationalize Microsoft Perception</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-10T20:37:18.000Z",
-    "source": "Security"
+    "title": "Every business needs AI FinOps. Here’s what to look for.",
+    "link": "https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/",
+    "description": "<p>Subscriptions are easy to budget for. Agents doing multi-step work aren't—and that's the spend leaders need new tools to manage.</p>\n<p>The post <a href=\"https://www.linkedin.com/pulse/every-business-needs-ai-finops-heres-what-look-jared-spataro-i5unc/\">Every business needs AI FinOps. Here&#8217;s what to look for.</a> appeared first on <a href=\"https://www.microsoft.com/en-us/copilot/blog\">Microsoft Copilot Blog</a>.</p>\n",
+    "pubDate": "2026-12-11T18:45:59.000Z",
+    "source": "Microsoft 365"
   },
   {
     "title": "Now available: Nonprofit Microsoft 365 Copilot Business SKU",
@@ -264,13 +446,6 @@
     "description": "Workspace: General • Announced: December 9",
     "pubDate": "2026-12-09T12:00:00.000Z",
     "source": "Partner Center Announcements"
-  },
-  {
-    "title": "ClickFix campaign targets crypto users with AI coding agent",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/",
-    "description": "<p>Microsoft Threat Intelligence identified a ClickFix campaign targeting cryptocurrency users that deploys a malicious browser extension and abuses a legitimate AI coding agent to steal data.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/\">ClickFix campaign targets crypto users with AI coding agent</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-08T19:31:32.000Z",
-    "source": "Security"
   },
   {
     "title": "[Launched] Generally Available: Microsoft Azure now available from new cloud region in Taiwan",
@@ -523,180 +698,5 @@
     "description": "Use Bicep retries and deployment scripts to handle resource readiness during a deployment.",
     "pubDate": "2026-11-30T18:11:18.000Z",
     "source": "Azure Architecture"
-  },
-  {
-    "title": "Announcing: Azure File Sync in Australia Central, Australia Central 2, Austria East, Chile Central, Denmark East and Mexico Central",
-    "link": "https://azure.microsoft.com/updates?id=582307",
-    "description": "Azure File Sync\nenables seamless tiering of data from on-premises Windows Servers to Azure\nFiles for hybrid use cases and simplified migration. It also enables you to\nleverage the performance, flexibility and compatibility of your on-premises\nWindows file",
-    "pubDate": "2026-11-30T17:41:29.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Implement the Transactional Outbox pattern by using Azure Cosmos DB",
-    "link": "https://learn.microsoft.com/azure/architecture/databases/guide/transactional-out-box-cosmos",
-    "description": "Learn how to use the Azure Cosmos DB change feed feature and Azure Service Bus for reliable messaging and at-least-once delivery of domain events in distributed applications.",
-    "pubDate": "2026-11-30T14:02:30.000Z",
-    "source": "Azure Architecture"
-  },
-  {
-    "title": "Baseline architecture for an Azure Kubernetes Service (AKS) cluster",
-    "link": "https://learn.microsoft.com/azure/architecture/reference-architectures/containers/aks/baseline-aks",
-    "description": "Learn about the reference architecture for the recommended baseline infrastructure that deploys an Azure Kubernetes Service (AKS) cluster.",
-    "pubDate": "2026-11-26T03:25:00.000Z",
-    "source": "Azure Architecture"
-  },
-  {
-    "title": "[In preview] Public Preview: ECMP Nexthop ",
-    "link": "https://azure.microsoft.com/updates?id=582326",
-    "description": "Equal-Cost Multi-Path (ECMP)\nrouting for Azure Virtual Network is now available in public preview, enabling\ncustomers to distribute traffic across multiple network appliances using a\nsingle user-defined route (UDR). \nCustomers can configure 2 to 16 next-h",
-    "pubDate": "2026-11-25T23:14:20.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Retirement: Support for Java 8, 11 and 17 in Azure Functions ends on September 1, 2027",
-    "link": "https://azure.microsoft.com/updates?id=568586",
-    "description": "Support for Java 8, 11 and 17 on Azure Functions is ending on September\n1, 2027. Your apps that are hosted on Azure Functions will continue to run, but\nsecurity updates will no longer be available, and we’ll no longer provide\ncustomer service for Java 8, ",
-    "pubDate": "2026-11-25T21:53:30.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "Azure Virtual Desktop landing zone design guide",
-    "link": "https://learn.microsoft.com/azure/architecture/landing-zones/azure-virtual-desktop/design-guide",
-    "description": "Learn about the design areas in the Azure landing zone architecture for Azure Virtual Desktop, including resource organization and networking.",
-    "pubDate": "2026-11-25T20:45:02.000Z",
-    "source": "Azure Architecture"
-  },
-  {
-    "title": "Ignite recap: AI Business Solutions",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#40",
-    "description": "Workspace: General • Announced: November 25",
-    "pubDate": "2026-11-25T12:00:00.000Z",
-    "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Defender for IoT OT security deprecation",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#39",
-    "description": "Workspace: General • Announced: November 25",
-    "pubDate": "2026-11-25T12:00:00.000Z",
-    "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Act on new partner opportunities",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#38",
-    "description": "Workspace: General • Announced: November 25",
-    "pubDate": "2026-11-25T12:00:00.000Z",
-    "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Oracle AI Database@Azure Masterclass",
-    "link": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november#37",
-    "description": "Workspace: General • Announced: November 25",
-    "pubDate": "2026-11-25T12:00:00.000Z",
-    "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Data warehousing and analytics in Microsoft Fabric",
-    "link": "https://learn.microsoft.com/azure/architecture/example-scenario/data/data-warehouse",
-    "description": "This example demonstrates a Microsoft Fabric data warehousing and analytics pipeline that integrates data from multiple sources into a unified analytics platform.",
-    "pubDate": "2026-11-24T18:12:59.000Z",
-    "source": "Azure Architecture"
-  },
-  {
-    "title": "[Launched] Generally Available: Azure Site Recovery support for zonal disaster recovery for Ultra disks",
-    "link": "https://azure.microsoft.com/updates?id=582171",
-    "description": "Azure Site Recovery now supports Zone-to-Zone Disaster\nRecovery (Zonal DR) for Azure Ultra disks. Customers can protect\nperformance-intensive virtual machines across Availability Zones against zonal\ndisruptions by replication and recovering them to anothe",
-    "pubDate": "2026-11-24T17:48:22.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Optimize agents from insights in Foundry Agent Service",
-    "link": "https://azure.microsoft.com/updates?id=581483",
-    "description": "Optimization from insights is in public preview in Foundry Agent Service. In the Foundry portal, start from an eligible insight in a prompt-agent trace to generate and evaluate candidate changes to the agent's instructions and function-calling tool descri",
-    "pubDate": "2026-11-24T16:52:07.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Govern MCP tools with your own gateway in Microsoft Foundry Agent Service",
-    "link": "https://azure.microsoft.com/updates?id=581498",
-    "description": "In public preview, Microsoft Foundry Agent Service lets you route MCP tool traffic through existing AI Gateway or Azure API Management endpoints that your organization manages. Configure the MCP route in the gateway first, then enter the gateway-routed en",
-    "pubDate": "2026-11-24T16:50:47.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Use Azure Storage permissions in Azure AI Search and Foundry IQ",
-    "link": "https://azure.microsoft.com/updates?id=581303",
-    "description": "Azure AI Search and Foundry IQ in Microsoft Foundry can use supported Azure Storage permissions to control access to search results.Once configured, search applications and AI agents return content based on each user's access. This reduces the need to cre",
-    "pubDate": "2026-11-24T16:49:39.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Azure Developer CLI extension for Azure Document Intelligence and Content Understanding in Foundry Tools",
-    "link": "https://azure.microsoft.com/updates?id=581318",
-    "description": "Within Microsoft Foundry, use azd ai cu commands to analyze documents with Azure Document Intelligence and Content Understanding in Foundry Tools. The extension for Azure Developer CLI (azd) can save analysis results as Markdown or JSON.You can start with",
-    "pubDate": "2026-11-24T16:45:59.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Cost controls for model and agent spending in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581323",
-    "description": "Within Microsoft Foundry, cost controls set a spending or token budget for a Foundry resource or project. When usage reaches a threshold that you set, a cost control sends an alert through Azure Event Grid or blocks new requests.You can apply a budget to ",
-    "pubDate": "2026-11-24T16:43:40.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Central governance of hosted-agent outbound domains in Foundry Agent Service",
-    "link": "https://azure.microsoft.com/updates?id=581328",
-    "description": "Administrators can use Azure Policy to govern outbound destinations for hosted agents in Foundry Agent Service. Agent authors configure and attach a compliant egress policy before creating an agent version. The egress policy then controls outbound request",
-    "pubDate": "2026-11-24T16:42:20.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Enterprise Knowledge Graph in Foundry IQ",
-    "link": "https://azure.microsoft.com/updates?id=581333",
-    "description": "Foundry IQ adds Enterprise Knowledge Graph as a knowledge source for questions that depend on relationships across your content.During indexing, it extracts entities and relationships from unstructured content, guided by an ontology you provide. Agents ca",
-    "pubDate": "2026-11-23T21:16:32.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Updated Guardrails experience in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581338",
-    "description": "In Microsoft Foundry, Guardrails helps developers configure runtime safety controls for agents, including classifiers, deterministic rules, and LLM-based judges.When an administrator policy requires controls for a project, Guardrails surfaces those requir",
-    "pubDate": "2026-11-23T21:15:04.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: IQ Retriever Zero in Foundry IQ",
-    "link": "https://azure.microsoft.com/updates?id=581343",
-    "description": "Foundry IQ can use an iterative retrieval model to break complex questions into focused searches. The model reviews search results and searches again when needed, within a configured budget, then passes the retrieved evidence to the model that answers the",
-    "pubDate": "2026-11-23T21:13:44.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Public Preview: Style and instruction control for HD V3 voices in Azure Speech in Foundry Tools",
-    "link": "https://azure.microsoft.com/updates?id=581353",
-    "description": "Azure Speech in Foundry Tools provides HD V3 voices with style and instruction control in public preview.Use supported controls to shape voice delivery for voice agents, narration, and other speech experiences.Learn more.",
-    "pubDate": "2026-11-23T21:12:25.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[In preview] Public Preview: Human annotation for agent evaluations in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581358",
-    "description": "Human annotation for agent evaluations is in public preview in Microsoft Foundry, as announced in the Microsoft IQ launch blog.Reviewers can add ratings, tags, comments, and expected outputs to agent traces. Use annotated conversation traces to build eval",
-    "pubDate": "2026-11-23T21:11:23.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Agent insights in Microsoft Foundry",
-    "link": "https://azure.microsoft.com/updates?id=581363",
-    "description": "In Microsoft Foundry, insights analyze agent traces to surface recurring patterns and group related issues.Review an insight and its supporting traces to investigate common failures and decide what to improve first.Use agent optimizer to test potential fi",
-    "pubDate": "2026-11-23T21:10:07.000Z",
-    "source": "Azure Updates"
-  },
-  {
-    "title": "[Launched] Generally Available: Files knowledge source for Foundry IQ",
-    "link": "https://azure.microsoft.com/updates?id=581368",
-    "description": "Upload files directly to a managed knowledge source in Foundry IQ. Foundry IQ processes and indexes the files for retrieval through a knowledge base, so you don't need to provision a storage account or scheduled indexer.Learn more.",
-    "pubDate": "2026-11-23T21:08:46.000Z",
-    "source": "Azure Updates"
   }
 ]
