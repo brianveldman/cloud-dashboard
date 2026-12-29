@@ -1,5 +1,12 @@
 [
   {
+    "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
+    "link": "https://azure.microsoft.com/updates?id=583246",
+    "description": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
+    "pubDate": "2026-12-28T16:59:02.000Z",
+    "source": "Azure Updates"
+  },
+  {
     "title": "Behind the prompts: What agentic attackers’ own conversations reveal",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/",
     "description": "<p>AI-powered attacks are getting cheaper, but they're not always going according to plan. Recovered conversations between attackers and their AI agents reveal what happens behind the scenes.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal/\">Behind the prompts: What agentic attackers’ own conversations reveal</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -690,13 +697,6 @@
     "link": "https://learn.microsoft.com/azure/architecture/guide/technology-choices/data-stores-getting-started",
     "description": "Learn how to choose the right Azure data store for your workloads by evaluating functional, performance, cost, and security requirements.",
     "pubDate": "2026-11-30T19:10:25.000Z",
-    "source": "Azure Architecture"
-  },
-  {
-    "title": "Handle resource readiness in Bicep deployments",
-    "link": "https://learn.microsoft.com/azure/architecture/guide/devops/deployment-scripts-property-check",
-    "description": "Use Bicep retries and deployment scripts to handle resource readiness during a deployment.",
-    "pubDate": "2026-11-30T18:11:18.000Z",
     "source": "Azure Architecture"
   }
 ]
