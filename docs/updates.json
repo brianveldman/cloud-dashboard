@@ -1,5 +1,12 @@
 [
   {
+    "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
+    "description": "<p>Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/\">Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-30T21:00:00.000Z",
+    "source": "Security"
+  },
+  {
     "title": "[In preview] Public Preview: One click upgrade to Hyperscale",
     "link": "https://azure.microsoft.com/updates?id=583246",
     "description": "The new upgrade to Azure SQL Database Hyperscale experience in SQL Server Management Studio (SSMS) provides an integrated, end-to-end path to modernize SQL Server databases to Azure. Directly from SSMS, you can assess your databases for Hyperscale readine",
@@ -285,13 +292,6 @@
     "description": "Workspace: General • Announced: December 15",
     "pubDate": "2026-12-15T12:00:00.000Z",
     "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Agentic offensive framework used in software supply chain attack affecting hundreds",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
-    "description": "<p>Signs of AI-agent operation surface in Stealer, a credential stealer delivered through a trusted diagnostic software updater. Learn how agentic naming patterns appear across the attack chain and how to detect, contain, and recover with Microsoft Defender.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/\">Agentic offensive framework used in software supply chain attack affecting hundreds</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-14T18:45:07.000Z",
-    "source": "Security"
   },
   {
     "title": "[Launched] Generally Available: Azure Database for PostgreSQL storage autogrow for Premium SSD v2",
