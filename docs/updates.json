@@ -1,5 +1,12 @@
 [
   {
+    "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash ",
+    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
+    "description": "<p>AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/\">Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash </a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
+    "pubDate": "2026-12-31T20:00:00.000Z",
+    "source": "Security"
+  },
+  {
     "title": "Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks",
     "link": "https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/",
     "description": "<p>Building on our December 11 customer guidance and the new agentic defenses we introduced on December 21, this post shows how Microsoft Perception and Microsoft Defender apply to the threats Microsoft Threat Intelligence reported last week.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/30/turning-threat-intelligence-into-action-strengthening-defenses-against-emerging-ai-powered-attacks/\">Turning threat intelligence into action: Strengthening defenses against emerging AI-powered attacks</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
@@ -271,13 +278,6 @@
     "description": "Workspace: General • Announced: December 16",
     "pubDate": "2026-12-16T12:00:00.000Z",
     "source": "Partner Center Announcements"
-  },
-  {
-    "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-    "link": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-    "description": "<p>Discover how Microsoft is helping organizations manage AI security risks across agents, identities, sensitive data, and cloud environments, following its recognition in the KuppingerCole Leadership Compass for AI-SPM.</p>\n<p>The post <a href=\"https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/\">Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026</a> appeared first on <a href=\"https://www.microsoft.com/en-us/security/blog\">Microsoft Security Blog</a>.</p>\n",
-    "pubDate": "2026-12-15T19:15:00.000Z",
-    "source": "Security"
   },
   {
     "title": "[Launched] Generally Available: Measure Synchronization Lag for Azure SQL Database Geo Replicas in the Azure Portal",
